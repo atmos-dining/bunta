@@ -746,7 +746,7 @@ body:not(.is-home) .section {
 
 .course-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
 }
 
@@ -866,7 +866,7 @@ body:not(.is-home) .section {
   padding: 28px 32px;
 }
 
-.course-drink-plan h3 {
+.course-drink-plan h2 {
   font-size: 18px;
   font-weight: 700;
   color: var(--primary);
@@ -1792,10 +1792,6 @@ body:not(.is-home) main { padding-top: 0; }
   .menu-grid,
   .drink-grid,
   .blog-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .course-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
